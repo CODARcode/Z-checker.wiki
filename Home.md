@@ -9,3 +9,7 @@ Some Z-checker reports can be downloaded from here:
 4. Hurricane-ISABEL: http://www.mcs.anl.gov/~shdi/download/z-checker-report-Hurricane-ISABEL.pdf
 5. EXAFEL: http://www.mcs.anl.gov/~shdi/download/z-checker-report-exafel.pdf
 6. QMCPack: http://www.mcs.anl.gov/~shdi/download/z-checker-report-QMCPack-preconditioned.pdf
+
+Please cite the following paper if you used Z-checker in your research/papers. Thanks!
+Tao, D., Di, S., Guo, H., Chen, Z., & Cappello, F. (2019). Z-checker: A framework for assessing lossy compression of scientific data. The International Journal of High Performance Computing Applications, 33(2), 285–303. 
+https://journals.sagepub.com/doi/abs/10.1177/1094342017737147
